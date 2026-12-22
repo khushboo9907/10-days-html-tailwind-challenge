@@ -37,12 +37,12 @@
 
         <!-- Main Navbar -->
         
-        <nav>
+        <nav class="flex items-center justify-between p-3">
             <!-- logo -->
-             <img src="images/pet.avif" alt="logo">
+             <img src="images/pet.avif" alt="logo" class="pl-4">
 
              <!-- nav links -->
-              <ul>
+              <ul class="flex items-center justify-between gap-10">
               <li><a href="dog">Dogs</a></li>
               <li><a href="cat">Cats</a></li>
               <li><a href="brand">Brands</a></li>
@@ -54,9 +54,19 @@
               </ul>
 
               <!-- search icon -->
-               <div>
-                <i class="fa-solid fa-magnifying-glass text-gray-600"></i>
+               <div class="flex items-center border rounded-full border-gray-700 px-4 py-2 gap-2 mr-16">
+                <i class="fa-solid fa-magnifying-glass text-gray-600 text-sm"></i>
+                <input type="text" placeholder="Search For Dry Food" class="text-sm outline-none bg-transparent">
                </div>
+
+               <!-- user action -->
+                <div class="flex items-center justify-between gap-5 text-xl mr-5 cursor-pointer">
+                    <a href="login"> <i class="fa-regular fa-user"></i>
+                    
+                    </a>
+                    <a href="wishlist"><i class="fa-regular fa-heart"></i></a>
+                    <a href="cart"><i class="fa-solid fa-bag-shopping"></i></a>
+                </div>
         </nav>
     </header>
 </body>
