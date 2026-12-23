@@ -36,39 +36,186 @@
         </div>
 
         <!-- Main Navbar -->
-        
+
         <nav class="flex items-center justify-between p-3">
             <!-- logo -->
-             <img src="images/pet.avif" alt="logo" class="pl-4">
+            <img src="images/pet.avif" alt="logo" class="pl-4">
 
-             <!-- nav links -->
-              <ul class="flex items-center justify-between gap-10">
-              <li><a href="dog">Dogs</a></li>
-              <li><a href="cat">Cats</a></li>
-              <li><a href="brand">Brands</a></li>
-              <li><a href="life">Lifestage</a></li>
-              <li><a href="etcare">Vetcare</a></li>
-              <li><a href="pharmacy">Pharmacy</a></li>
-              <li><a href="groom">Grooming</a></li>
-              <li><a href="sale">Sales</a></li>
-              </ul>
+            <!-- nav links -->
+            <ul class="flex items-center justify-between gap-10 font-semibold">
+                <li><a href="dog">Dogs</a></li>
+                <li><a href="cat">Cats</a></li>
+                <li><a href="brand">Brands</a></li>
+                <li><a href="life">Lifestage</a></li>
+                <li><a href="etcare">Vetcare</a></li>
+                <li><a href="pharmacy">Pharmacy</a></li>
+                <li><a href="groom">Grooming</a></li>
+                <li><a href="sale">Sales</a></li>
+            </ul>
 
-              <!-- search icon -->
-               <div class="flex items-center border rounded-full border-gray-700 px-4 py-2 gap-2 mr-16">
+            <!-- search icon -->
+            <div class="flex items-center border rounded-full border-gray-700 px-4 py-2 gap-2 mr-16">
                 <i class="fa-solid fa-magnifying-glass text-gray-600 text-sm"></i>
                 <input type="text" placeholder="Search For Dry Food" class="text-sm outline-none bg-transparent">
-               </div>
+            </div>
 
-               <!-- user action -->
-                <div class="flex items-center justify-between gap-5 text-xl mr-5 cursor-pointer">
-                    <a href="login"> <i class="fa-regular fa-user"></i>
-                    
-                    </a>
-                    <a href="wishlist"><i class="fa-regular fa-heart"></i></a>
-                    <a href="cart"><i class="fa-solid fa-bag-shopping"></i></a>
-                </div>
+            <!-- user action -->
+            <div class="flex items-center justify-between gap-5 text-xl mr-5 cursor-pointer">
+                <a href="login"> <i class="fa-regular fa-user"></i>
+
+                </a>
+                <a href="wishlist"><i class="fa-regular fa-heart"></i></a>
+                <a href="cart"><i class="fa-solid fa-bag-shopping"></i></a>
+            </div>
         </nav>
     </header>
-</body>
+    <!-- hero section  -->
+    <section class="relative w-full h-[515px]">
+        <div class="w-full h-full overflow-hidden">
+            <img src="images/clothing.avif" alt="Pet clothing" class="w-full h-full object-cover">
+            <img src="images/Toys.webp" alt="" class="w-full h-full object-cover">
+            <img src="images/grooming.webp" alt="" class="w-full h-full object-cover">
+        </div>
+        <div>
+            <button class="absolute left-4 top-1/2 -translate-y-1/2">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="absolute right-4 top-1/2 -translate-y-1/2">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
 
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-2 z-10">
+            <span class="w-3 h-3 rounded-full bg-white"></span>
+            <span class="w-3 h-3 rounded-full bg-white"></span>
+            <span class="w-3 h-3 rounded-full bg-white"></span>
+        </div>
+    </section>
+</body>
+<!-- Shop By Categories -->
+<section class="relative w-full py-8">
+
+    <!-- Heading -->
+    <div class="flex items-center justify-center mb-8">
+        <h1 class="text-3xl font-extrabold font-serif">
+            Shop By Categories
+        </h1>
+    </div>
+
+    <!-- Categories -->
+    <div class="flex items-start justify-between px-20 gap-6">
+
+        <!-- Pharmacy -->
+        <div class="flex flex-col items-center gap-2">
+            <img src="images/Pharmacy.avif" alt="Pharmacy"
+                class="w-20 h-20 rounded-full object-cover border border-gray-300">
+            <span class="text-sm text-center">Pharmacy</span>
+        </div>
+
+        <!-- Treats -->
+        <div class="flex flex-col items-center gap-2">
+            <img src="images/Treats.avif" alt="Treats"
+                class="w-20 h-20 rounded-full object-cover border border-gray-300">
+            <span class="text-sm text-center">Treats</span>
+        </div>
+
+        <!-- Toys -->
+        <div class="flex flex-col items-center gap-2">
+            <img src="images/Toys.avif" alt="Toys" class="w-20 h-20 rounded-full object-cover border border-gray-300">
+            <span class="text-sm text-center">Toys</span>
+        </div>
+
+        <!-- Vet Care -->
+        <div class="flex flex-col items-center gap-2">
+            <img src="images/Vet_Care.avif" alt="Vet Care"
+                class="w-20 h-20 rounded-full object-cover border border-gray-300">
+            <span class="text-sm text-center">Vet Care</span>
+        </div>
+
+        <!-- Small Pets -->
+        <div class="flex flex-col items-center gap-2">
+            <img src="images/Small.avif" alt="Small Pets"
+                class="w-20 h-20 rounded-full object-cover border border-gray-300">
+            <span class="text-sm text-center">Small Pets</span>
+        </div>
+
+        <!-- Grooming -->
+        <div class="flex flex-col items-center gap-2">
+            <img src="images/Grooming.avif" alt="Grooming"
+                class="w-20 h-20 rounded-full object-cover border border-gray-300">
+            <span class="text-sm text-center">Grooming</span>
+        </div>
+
+        <!-- Beds -->
+        <div class="flex flex-col items-center gap-2">
+            <img src="images/Beds.avif" alt="Beds" class="w-20 h-20 rounded-full object-cover border border-gray-300">
+            <span class="text-sm text-center">Beds</span>
+        </div>
+
+        <!-- Clothing -->
+        <div class="flex flex-col items-center gap-2">
+            <img src="images/clothing_category.avif" alt="Clothing"
+                class="w-20 h-20 rounded-full object-cover border border-gray-300">
+            <span class="text-sm text-center">Clothing</span>
+        </div>
+
+        <!-- Lifestyle -->
+        <div class="flex flex-col items-center gap-2">
+            <img src="images/Lifestyle.avif" alt="Lifestyle"
+                class="w-20 h-20 rounded-full object-cover border border-gray-300">
+            <span class="text-sm text-center">Lifestyle</span>
+        </div>
+
+    </div>
+
+    <!-- Navigation Arrows -->
+    <div class="absolute top-[60%] left-0 right-0 flex justify-between px-4 -translate-y-1/2 pointer-events-none">
+
+        <!-- Left Arrow -->
+        <button
+            class="w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center pointer-events-auto hover:bg-gray-100">
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+
+        <!-- Right Arrow -->
+        <button
+            class="w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center pointer-events-auto hover:bg-gray-100">
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+    </div>
+
+</section>
+<!-- banner -->
+<section class="flex items-start justify-center py-4">
+    <img src="images/Banner.webp" alt="" class=" rounded-2xl  cursor-pointer">
+</section>
+
+    <!-- best deal -->
+     <section>
+        <div class="flex items-start justify-center mb-8">
+            <h1 class="text-3xl font-extrabold font-serif">Best Deals</h1>
+        </div>
+
+        <section>
+
+    <!-- Category Tabs -->
+    <div>
+        <button>Dry Food</button>
+        <button>Wet Food</button>
+        <button>Fresh Food</button>
+        <button>Prescription Food</button>
+        <button>Treats</button>
+        <button>Biscuits & Cookies</button>
+        <button>Toys</button>
+        <button>Bowl</button>
+        <button>Clothing</button>
+    </div>
+
+    <!-- Product Cards -->
+    <div>
+        <!-- Product cards will come here -->
+    </div>
+
+     </section>
 </html>
